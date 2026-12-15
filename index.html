@@ -43,7 +43,7 @@ svg{max-width:100%}
 #doors.gone{display:none}
 #seal{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;display:grid;place-items:center;gap:14px;text-align:center;background:none;border:0;color:var(--ivory);cursor:pointer;font:inherit;transition:opacity .5s}
 #doors.open #seal{opacity:0;pointer-events:none}
-#seal .medal{width:150px;height:150px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,var(--g1),var(--gold) 45%,var(--g2));color:var(--m2);font:56px/1 "Great Vibes",cursive;box-shadow:0 0 0 6px var(--m1),0 0 0 9px var(--gold),0 14px 40px #000a}
+#seal .medal{width:150px;height:150px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,var(--g1),var(--gold) 45%,var(--g2));color:var(--m2);font:700 44px/1 Cinzel,serif;box-shadow:0 0 0 6px var(--m1),0 0 0 9px var(--gold),0 14px 40px #000a}
 #seal span{font:700 15px Cinzel,serif;color:var(--g1)}
 #seal small{font-size:15px;color:#f1d9c4}
 
@@ -60,6 +60,7 @@ svg{max-width:100%}
 .bless{font:600 15px Mulish,sans-serif;color:#f6d9a8;margin:0 0 6px}
 .req{color:#f1d9c4;margin:0 0 20px}
 #names{font:clamp(58px,11vw,124px)/1 "Great Vibes",cursive;margin:4px 0}
+.ini{font-family:Cinzel,Georgia,serif;font-weight:700;font-size:.8em;margin-right:.04em}
 #names .amp{display:block;font:500 clamp(22px,3vw,30px)/1.4 Cinzel,serif;color:var(--g1);-webkit-text-fill-color:var(--g1)}
 .date{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:14px;max-width:520px;margin:22px auto 6px;font:700 clamp(15px,2vw,18px)/1.3 Cinzel,serif;color:var(--g1)}
 .date .mid{border-inline:2px solid var(--gold);padding:0 18px;font-size:clamp(40px,7vw,62px);line-height:1}
@@ -158,7 +159,7 @@ footer .names{font:clamp(44px,8vw,72px)/1.1 "Great Vibes",cursive}
 <div id="doors" aria-hidden="false">
   <div class="d l"></div><div class="d r"></div>
   <button id="seal" type="button" aria-label="Open the invitation">
-    <span class="medal" id="seal-m">A&amp;A</span>
+    <span class="medal" id="seal-m">A &amp; A</span>
     <span>You are invited</span>
     <small>Tap to open</small>
   </button>
@@ -171,7 +172,7 @@ footer .names{font:clamp(44px,8vw,72px)/1.1 "Great Vibes",cursive}
   <div class="card">
     <p class="bless">With the blessings of our elders and families</p>
     <p class="req">we joyfully invite you to celebrate the wedding of</p>
-    <h1 id="names" class="gold">Arjun B<span class="amp">and</span>Anushreya S</h1>
+    <h1 id="names" class="gold"><span class="ini">A</span>rjun B<span class="amp">and</span><span class="ini">A</span>nushreya S</h1>
     <div class="date">
       <div class="a">Friday<br>March</div>
       <div class="mid"><span class="gold">12</span><small>2027</small></div>
@@ -193,7 +194,7 @@ footer .names{font:clamp(44px,8vw,72px)/1.1 "Great Vibes",cursive}
     <p>Two little paths that wandered apart<br>found the same road, and one shared heart.</p>
     <p>Beneath the marigolds, the lamps aglow,<br>a promise new, from long ago.</p>
     <p>Seven small steps, a lifetime to keep.<br>Come bless the vows that run so deep.</p>
-    <cite class="gold">with love, Arjun &amp; Anushreya</cite>
+    <cite class="gold">with love, <span class="ini">A</span>rjun &amp; <span class="ini">A</span>nushreya</cite>
   </blockquote>
 </div></section>
 
@@ -266,7 +267,7 @@ footer .names{font:clamp(44px,8vw,72px)/1.1 "Great Vibes",cursive}
 const CONFIG = {
   groom: "Arjun B",
   bride: "Anushreya S",
-  initials: "A&A",
+  initials: "A & A",
   timeZone: "Asia/Kolkata",
   countdownTo: "2027-03-12T07:30:00+05:30",
   venue: {
@@ -352,8 +353,9 @@ if (!reduce) {
 }
 
 /* ---------- names and links ---------- */
-$("names").innerHTML = esc(CONFIG.groom) + '<span class="amp">and</span>' + esc(CONFIG.bride);
-$("f-names").textContent = couple;
+const fancy = n => '<span class="ini">' + esc(n.charAt(0).toUpperCase()) + "</span>" + esc(n.slice(1));
+$("names").innerHTML = fancy(CONFIG.groom) + '<span class="amp">and</span>' + fancy(CONFIG.bride);
+$("f-names").innerHTML = fancy(CONFIG.groom) + " &amp; " + fancy(CONFIG.bride);
 const main = evs.find(e => e.start === CONFIG.countdownTo) || evs[0];
 $("h-time").textContent = tStr(main.s);
 $("b-cal").href = calLink(main);

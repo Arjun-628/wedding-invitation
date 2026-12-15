@@ -10,7 +10,7 @@
 <meta property="og:description" content="Engagement 11 March 2027 · Wedding 12 March 2027 · Sri Devi Palace, Chennai">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@1,500&family=Cinzel:wght@500;700&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@1,500&family=Noto+Serif+Tamil:wght@500;700&family=Cinzel:wght@500;700&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--m1:#4a0718;--m2:#2e0410;--m3:#6b0d26;--gold:#e8b84a;--g1:#fbe7a6;--g2:#c98f1a;--ivory:#fff8ec;--ink:#3a0613;--mari:#f59e0b}
 *{box-sizing:border-box;min-width:0}
@@ -132,6 +132,10 @@ nav a:hover{color:#fff}
 #poem{background:var(--m2);text-align:center}
 #poem blockquote{margin:0 auto;max-width:640px;font:italic 500 clamp(22px,3.2vw,30px)/1.5 "Cormorant Garamond",Georgia,serif;color:#fbe7d4}
 #poem blockquote p{margin:0 0 .9em}
+#poem .ta{font:500 clamp(20px,2.8vw,27px)/1.75 "Noto Serif Tamil","Latha",serif;font-style:normal}
+#poem details{margin:4px auto 0;max-width:560px;font-size:15px;color:#e2bfa8}
+#poem summary{cursor:pointer;color:var(--g1);font-weight:800;min-height:44px;display:inline-flex;align-items:center}
+#poem details p{font:italic 500 19px/1.5 "Cormorant Garamond",Georgia,serif;color:#f1d9c4;margin:6px 0 0}
 #poem cite{display:block;font:clamp(34px,5vw,48px)/1 "Great Vibes",cursive;font-style:normal;margin-top:6px}
 .near{color:var(--g1);font-weight:800;margin:-10px 0 24px}
 .tiny{font:italic 500 21px/1.4 "Cormorant Garamond",Georgia,serif;color:#fbe7d4;margin:6px 0 0}
@@ -176,7 +180,7 @@ footer .names{font:clamp(44px,8vw,72px)/1.1 "Great Vibes",cursive}
     <div class="date">
       <div class="a">Friday<br>March</div>
       <div class="mid"><span class="gold">12</span><small>2027</small></div>
-      <div class="b">Muhurtham<br><span id="h-time">7:30 AM</span></div>
+      <div class="b">Muhurtham<br><span id="h-time">8:30 AM</span></div>
     </div>
     <p class="place">Engagement on Thursday 11 March · Sri Devi Palace, Chennai</p>
     <div id="cd" aria-label="Countdown to the wedding"></div>
@@ -191,10 +195,13 @@ footer .names{font:clamp(44px,8vw,72px)/1.1 "Great Vibes",cursive}
 <section id="poem" class="band"><div class="in">
   <svg class="orn" viewBox="0 0 220 24" aria-hidden="true"><path d="M0 12h80M140 12h80" stroke="#e8b84a" stroke-width="1.5"/><path d="M110 2l10 10-10 10-10-10z" fill="#e8b84a"/><circle cx="88" cy="12" r="3" fill="#e8b84a"/><circle cx="132" cy="12" r="3" fill="#e8b84a"/></svg>
   <blockquote>
-    <p>Two little paths that wandered apart<br>found the same road, and one shared heart.</p>
-    <p>Beneath the marigolds, the lamps aglow,<br>a promise new, from long ago.</p>
-    <p>Seven small steps, a lifetime to keep.<br>Come bless the vows that run so deep.</p>
-    <cite class="gold">with love, <span class="ini">A</span>rjun &amp; <span class="ini">A</span>nushreya</cite>
+    <div class="ta" lang="ta">
+      <p>இரு வழிப் பாதைகள் ஒன்றாய்ச் சேர,<br>இரு மனம் இணைந்து ஓர் உயிர் ஆக,</p>
+      <p>மல்லிகை மணக்கும் மணப்பந்தலிலே,<br>மங்கல நாண் பூட்டும் நன்னாளிலே,</p>
+      <p>ஏழு அடிகள் சேர்ந்து நடப்போம்,<br>உங்கள் ஆசியுடன் வாழ்வைத் தொடங்குவோம்.</p>
+    </div>
+    <details><summary>Read in English</summary><p>Two paths come together as one, two hearts join into a single life. Under the jasmine-scented wedding canopy, on the blessed day the sacred thread is tied, we will walk seven steps together and begin our life with your blessings.</p></details>
+    <cite class="gold"><span lang="ta" style="font:700 .5em 'Noto Serif Tamil',serif;display:block;margin-bottom:6px">அன்புடன்</span><span class="ini">A</span>rjun &amp; <span class="ini">A</span>nushreya</cite>
   </blockquote>
 </div></section>
 
@@ -269,7 +276,7 @@ const CONFIG = {
   bride: "Anushreya S",
   initials: "A & A",
   timeZone: "Asia/Kolkata",
-  countdownTo: "2027-03-12T07:30:00+05:30",
+  countdownTo: "2027-03-12T08:30:00+05:30",
   venue: {
     name: "Sri Devi Palace",
     address: "119, Vengaivasal Main Road, Santhosapuram, Chennai 600073",
@@ -282,7 +289,7 @@ const CONFIG = {
   events: [
     { name: "Engagement", start: "2027-03-11T18:00:00+05:30", end: "2027-03-11T19:30:00+05:30", place: "Main hall", dress: "Festive" },
     { name: "Engagement dinner", start: "2027-03-11T19:30:00+05:30", end: "2027-03-11T22:00:00+05:30", place: "Dining hall", dress: "" },
-    { name: "Muhurtham", start: "2027-03-12T07:30:00+05:30", end: "2027-03-12T09:30:00+05:30", place: "Main hall", dress: "Traditional silk" },
+    { name: "Muhurtham", start: "2027-03-12T08:30:00+05:30", end: "2027-03-12T10:30:00+05:30", place: "Main hall", dress: "Traditional silk" },
     { name: "Wedding feast", start: "2027-03-12T11:30:00+05:30", end: "2027-03-12T14:30:00+05:30", place: "Dining hall", dress: "" }
   ],
   // Live updates. Newest shows on top. pin:true keeps a note first.

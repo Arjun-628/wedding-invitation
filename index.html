@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Arjun B & Anushreya S wedding</title>
-<meta name="claude:search" content="A grand wedding invitation website for guests, opened from a QR code on the printed card. Gold doors open onto the couple's names over a turning gold mandala and a mango-leaf thoranam, with a live countdown, a live board of what is happening now, the two-day schedule, the venue map with directions, and easy buttons to add to calendar or share. Deep maroon and gold, like a South Indian wedding invitation.">
+<meta name="claude:search" content="A grand wedding invitation website for guests, opened from a QR code on the printed card. Gold doors open onto a short poem and the couple's names over a turning gold mandala and a mango-leaf thoranam, with a live countdown, a live board of what is happening now, the two-day schedule, the venue map with directions, and easy buttons to add to calendar or share. Deep maroon and gold, like a South Indian wedding invitation.">
 <meta name="theme-color" content="#3a0613">
 <meta property="og:title" content="Arjun B & Anushreya S · Wedding invitation">
 <meta property="og:description" content="Engagement 11 March 2027 · Wedding 12 March 2027 · Sri Devi Palace, Chennai">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel:wght@500;700&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@1,500&family=Cinzel:wght@500;700&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--m1:#4a0718;--m2:#2e0410;--m3:#6b0d26;--gold:#e8b84a;--g1:#fbe7a6;--g2:#c98f1a;--ivory:#fff8ec;--ink:#3a0613;--mari:#f59e0b}
 *{box-sizing:border-box;min-width:0}
@@ -125,11 +125,15 @@ nav a:hover{color:#fff}
 #map .ph svg{width:120px;margin:0 auto}
 .vinfo h3{font:700 clamp(28px,4vw,40px)/1.1 Cinzel,serif;margin-bottom:10px}
 .vinfo address{font-style:normal;font-size:19px;margin-bottom:22px;color:#fbe7d4}
-.facts{list-style:none;padding:0;margin:0 0 26px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.facts li{background:#2e041099;border:1px solid #e8b84a55;border-radius:16px;padding:14px 16px}
-.facts b{display:block;font:700 24px/1.1 Cinzel,serif;color:var(--g1)}
-.facts span{font-size:15px;color:#f1d9c4}
 .vinfo .row{justify-content:flex-start}
+
+/* ---------- poem ---------- */
+#poem{background:var(--m2);text-align:center}
+#poem blockquote{margin:0 auto;max-width:640px;font:italic 500 clamp(22px,3.2vw,30px)/1.5 "Cormorant Garamond",Georgia,serif;color:#fbe7d4}
+#poem blockquote p{margin:0 0 .9em}
+#poem cite{display:block;font:clamp(34px,5vw,48px)/1 "Great Vibes",cursive;font-style:normal;margin-top:6px}
+.near{color:var(--g1);font-weight:800;margin:-10px 0 24px}
+.tiny{font:italic 500 21px/1.4 "Cormorant Garamond",Georgia,serif;color:#fbe7d4;margin:6px 0 0}
 
 /* ---------- footer ---------- */
 footer{background:var(--m2);text-align:center;padding-bottom:calc(110px + env(safe-area-inset-bottom))}
@@ -183,6 +187,16 @@ footer .names{font:clamp(44px,8vw,72px)/1.1 "Great Vibes",cursive}
   <a class="scrollcue" href="#live">Live updates<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></a>
 </header>
 
+<section id="poem" class="band"><div class="in">
+  <svg class="orn" viewBox="0 0 220 24" aria-hidden="true"><path d="M0 12h80M140 12h80" stroke="#e8b84a" stroke-width="1.5"/><path d="M110 2l10 10-10 10-10-10z" fill="#e8b84a"/><circle cx="88" cy="12" r="3" fill="#e8b84a"/><circle cx="132" cy="12" r="3" fill="#e8b84a"/></svg>
+  <blockquote>
+    <p>Two little paths that wandered apart<br>found the same road, and one shared heart.</p>
+    <p>Beneath the marigolds, the lamps aglow,<br>a promise new, from long ago.</p>
+    <p>Seven small steps, a lifetime to keep.<br>Come bless the vows that run so deep.</p>
+    <cite class="gold">with love, Arjun &amp; Anushreya</cite>
+  </blockquote>
+</div></section>
+
 <nav aria-label="Sections"><div class="scroll">
   <a href="#live">Live</a><a href="#events">Schedule</a><a href="#venue">Venue</a><a href="#contact">Contact</a>
 </div></nav>
@@ -190,7 +204,7 @@ footer .names{font:clamp(44px,8vw,72px)/1.1 "Great Vibes",cursive}
 <section id="live" class="band"><div class="in">
   <svg class="orn" viewBox="0 0 220 24" aria-hidden="true"><path d="M0 12h80M140 12h80" stroke="#e8b84a" stroke-width="1.5"/><path d="M110 2l10 10-10 10-10-10z" fill="#e8b84a"/><circle cx="88" cy="12" r="3" fill="#e8b84a"/><circle cx="132" cy="12" r="3" fill="#e8b84a"/></svg>
   <h2 class="gold">Live updates</h2>
-  <p class="sub">Keep this page open on the day. It shows what is happening right now and any announcements from the family.</p>
+  <p class="tiny">Every moment, as it happens</p><p class="sub">Keep this page open on the day. It shows what is happening right now and any announcements from the family.</p>
   <div id="now" aria-live="polite"><span class="dot"></span><div><span id="now-k"></span><b id="now-t"></b><span id="now-s"></span></div></div>
   <ul class="feed" id="feed"></ul>
   <p class="note" id="feed-note"></p>
@@ -207,13 +221,13 @@ footer .names{font:clamp(44px,8vw,72px)/1.1 "Great Vibes",cursive}
 <section id="venue" class="band"><div class="in">
   <svg class="orn" viewBox="0 0 220 24" aria-hidden="true"><path d="M0 12h80M140 12h80" stroke="#e8b84a" stroke-width="1.5"/><path d="M110 2l10 10-10 10-10-10z" fill="#e8b84a"/><circle cx="88" cy="12" r="3" fill="#e8b84a"/><circle cx="132" cy="12" r="3" fill="#e8b84a"/></svg>
   <h2 class="gold">Venue</h2>
-  <p class="sub">Both days are at the same place.</p>
+  <p class="sub">Both days are at the same place. Follow the music, the jasmine and the happy faces.</p>
   <div class="vg">
     <div class="frame"><div id="map"></div></div>
     <div class="vinfo">
       <h3 class="gold" id="v-name"></h3>
       <address id="v-addr"></address>
-      <ul class="facts" id="v-facts"></ul>
+      <p class="near" id="v-near"></p>
       <div class="row">
         <a class="btn" id="v-dir" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.7 11.3l-9-9a1 1 0 0 0-1.4 0l-9 9a1 1 0 0 0 0 1.4l9 9a1 1 0 0 0 1.4 0l9-9a1 1 0 0 0 0-1.4zM14 14.5V12h-4v3H8v-4a1 1 0 0 1 1-1h5V7.5l3.5 3.5z"/></svg>Get directions</a>
         <button class="btn o" id="v-copy" type="button">Copy address</button>
@@ -226,6 +240,7 @@ footer .names{font:clamp(44px,8vw,72px)/1.1 "Great Vibes",cursive}
 <footer id="contact" class="band"><div class="in">
   <p class="bless">Your presence is our greatest blessing</p>
   <div class="names gold" id="f-names"></div>
+  <p class="tiny">Bring your smiles and your blessings. We'll take care of the sweets.</p>
   <div id="c-wrap">
     <p style="margin:18px 0 0">Need help finding us on the day? Call any of us.</p>
     <div class="contacts" id="contacts"></div>
@@ -259,7 +274,7 @@ const CONFIG = {
     address: "119, Vengaivasal Main Road, Santhosapuram, Chennai 600073",
     mapsLink: "https://maps.google.com/?cid=7733954165335358292",
     embedQuery: "Sri Devi Palace, Vengaivasal Main Road, Santhosapuram, Chennai 600073",
-    facts: [["1,200", "seats in the air-conditioned hall"], ["Large", "dining hall for the feast"], ["8 rooms", "for guests to rest"], ["Near", "Tambaram and Medavakkam"]]
+    near: "Near Tambaram and Medavakkam"
   },
   // Event times below are placeholders until confirmed. Change start and end.
   timesNote: "Event timings will be confirmed soon.",
@@ -406,7 +421,7 @@ pullSheet(); setInterval(pullSheet, 60000);
 /* ---------- venue ---------- */
 $("v-name").textContent = V.name;
 $("v-addr").textContent = V.address;
-$("v-facts").innerHTML = V.facts.map(([b, s]) => "<li><b>" + esc(b) + "</b><span>" + esc(s) + "</span></li>").join("");
+$("v-near").textContent = V.near;
 $("v-share").href = "https://wa.me/?text=" + encodeURIComponent(V.name + "\n" + V.address + "\n" + V.mapsLink);
 if (/claude|anthropic/.test(location.hostname) || location.protocol === "file:") {
   $("map").innerHTML = '<div class="ph"><svg viewBox="0 0 24 24" fill="#e8b84a"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><b class="gold" style="font:700 24px Cinzel,serif">' + esc(V.name) + "</b><span>The live map shows here on the published site.</span></div>";
